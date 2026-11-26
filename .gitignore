@@ -1,0 +1,15 @@
+# Python и виртуальные окружения
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook кэш
+.ipynb_checkpoints/
+
+# Системные файлы macOS
+.DS_Store
+
+# Личные и чувствительные данные
+*Money0k*
+CV_draft.md
